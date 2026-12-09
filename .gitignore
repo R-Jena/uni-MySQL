@@ -1,0 +1,33 @@
+# MySQL dumps, logs, and local credentials
+*.dump
+*.bak
+*.log
+*.err
+*.pid
+*.sock
+.my.cnf
+my.cnf
+
+# Environment and secret files
+.env
+.env.local
+.env.*.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE directories
+.vscode/
+.idea/
+.zed/
+*.swp
+*.swo
+*~
+
+# Temporary query outputs and exports
+*.csv
+*.tsv
+output/
+tmp/
